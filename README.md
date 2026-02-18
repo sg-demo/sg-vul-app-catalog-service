@@ -1,0 +1,12 @@
+# sg-vul-app-catalog-service
+
+Catalog service: a service in the fictional sg-vul-app platform (Sourcegraph demo data).
+
+- Owner: `team-growth`
+- Version: 2.7.1
+
+## Build
+
+```
+docker build -t catalog-service .
+```
