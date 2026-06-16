@@ -1,6 +1,6 @@
 # Service: catalog-service
 # Owner: team-growth
-FROM eclipse-temurin:17.0.8_7-jdk-focal AS build
+FROM eclipse-temurin:17-jdk AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
